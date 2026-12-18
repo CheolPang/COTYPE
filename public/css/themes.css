@@ -1,0 +1,261 @@
+/* VS Code sources: microsoft/vscode extensions/theme-defaults/themes/dark_modern.json → dark_plus.json → dark_vs.json; light_modern.json → light_plus.json → light_vs.json; src/vs/editor/common/core/editorColorRegistry.ts; src/vs/platform/theme/common/colors/editorColors.ts; src/vs/platform/theme/common/colors/listColors.ts; src/vs/platform/theme/common/colors/miscColors.ts; src/vs/workbench/contrib/testing/browser/theme.ts @ 9842236b86387b28ea0aef9d13bddeecc2154f07 (MIT, Copyright (c) Microsoft Corporation).
+   JetBrains source: JetBrains/intellij-community platform/platform-resources/src/themes/islands/ManyIslandsDark.theme.json and IslandSchemeDark.xml @ beee6679d2961d92e2946d8fe3be5d035104bb30 (Apache-2.0, Copyright JetBrains s.r.o.). */
+
+:root, :root[data-theme="vscode-dark"] {
+  --workbench-bg: #181818; /* sideBar.background */
+  --titlebar-bg: #181818; /* titleBar.activeBackground */
+  --titlebar-fg: #CCCCCC; /* titleBar.activeForeground */
+  --activitybar-bg: #181818; /* activityBar.background */
+  --activitybar-fg: #D7D7D7; /* activityBar.foreground */
+  --activitybar-inactive-fg: #868686; /* activityBar.inactiveForeground */
+  --activitybar-active-border: #0078D4; /* activityBar.activeBorder */
+  --sidebar-bg: #181818; /* sideBar.background */
+  --sidebar-fg: #CCCCCC; /* sideBar.foreground */
+  --sidebar-title-fg: #CCCCCC; /* sideBarTitle.foreground */
+  --list-hover-bg: #2A2D2E; /* default: registerColor('list.hoverBackground') */
+  --list-active-bg: #04395E; /* default: registerColor('list.activeSelectionBackground') */
+  --list-active-fg: #FFFFFF; /* default: registerColor('list.activeSelectionForeground') */
+  --editor-bg: #1F1F1F; /* editor.background */
+  --editor-fg: #CCCCCC; /* editor.foreground */
+  --gutter-fg: #6E7681; /* editorLineNumber.foreground */
+  --tabs-bg: #181818; /* editorGroupHeader.tabsBackground */
+  --tab-active-bg: #1F1F1F; /* tab.activeBackground */
+  --tab-active-fg: #FFFFFF; /* tab.activeForeground */
+  --tab-inactive-bg: #181818; /* tab.inactiveBackground */
+  --tab-inactive-fg: #9D9D9D; /* tab.inactiveForeground */
+  --tab-active-border: #0078D4; /* tab.activeBorderTop */
+  --tab-border: #2B2B2B; /* tab.border */
+  --panel-bg: #181818; /* panel.background */
+  --panel-border: #2B2B2B; /* panel.border */
+  --panel-tab-active-fg: #CCCCCC; /* panelTitle.activeForeground */
+  --panel-tab-fg: #9D9D9D; /* panelTitle.inactiveForeground */
+  --panel-tab-active-border: #0078D4; /* panelTitle.activeBorder */
+  --statusbar-bg: #181818; /* statusBar.background */
+  --statusbar-fg: #CCCCCC; /* statusBar.foreground */
+  --statusbar-border: #2B2B2B; /* statusBar.border */
+  --border: #FFFFFF17; /* editorGroup.border */
+  --focus-border: #0078D4; /* focusBorder */
+  --accent: #0078D4; /* button.background */
+  --fg: #CCCCCC; /* foreground */
+  --fg-dim: #9D9D9D; /* descriptionForeground */
+  --link: #4daafc; /* textLink.foreground */
+  --input-bg: #313131; /* input.background */
+  --input-fg: #CCCCCC; /* input.foreground */
+  --input-border: #3C3C3C; /* input.border */
+  --input-placeholder: #989898; /* input.placeholderForeground */
+  --button-bg: #0078D4; /* button.background */
+  --button-fg: #FFFFFF; /* button.foreground */
+  --button-hover-bg: #026EC1; /* button.hoverBackground */
+  --button2-bg: #00000000; /* button.secondaryBackground */
+  --button2-fg: #CCCCCC; /* button.secondaryForeground */
+  --button2-hover-bg: #2B2B2B; /* button.secondaryHoverBackground */
+  --check-bg: #313131; /* checkbox.background */
+  --check-border: #3C3C3C; /* checkbox.border */
+  --dialog-bg: #202020; /* editorWidget.background */
+  --dialog-border: #313131; /* widget.border */
+  --shadow: rgba(0, 0, 0, 0.36); /* default: registerColor('widget.shadow') */
+  --badge-bg: #616161; /* badge.background */
+  --badge-fg: #F8F8F8; /* badge.foreground */
+  --settings-header-fg: #FFFFFF; /* settings.headerForeground */
+  --scrollbar-thumb: rgba(121, 121, 121, 0.4); /* default: registerColor('scrollbarSlider.background') */
+  --scrollbar-thumb-hover: rgba(100, 100, 100, 0.7); /* default: registerColor('scrollbarSlider.hoverBackground') */
+  --error: #F14C4C; /* default: registerColor('editorError.foreground') */
+  --warning: #CCA700; /* default: registerColor('editorWarning.foreground') */
+  --correct: #73c991; /* default: registerColor('testing.iconPassed') */
+  --cursor: #AEAFAD; /* default: registerColor('editorCursor.foreground') */
+  --wrong: #F14C4C; /* derived: --error value */
+  --pending: #6E7681; /* derived: editorLineNumber.foreground contrast 3.59:1 ≥ 3.0 */
+  --auto-bg: #0064001a; /* default: registerColor('editorBracketMatch.background') */
+  --auto-border: #888; /* default: registerColor('editorBracketMatch.border') */
+  --kw: #569cd6; /* tokenColors: keyword */
+  --str: #ce9178; /* tokenColors: string */
+  --num: #b5cea8; /* tokenColors: constant.numeric */
+  --cmt: #6A9955; /* tokenColors: comment */
+  --fn: #DCDCAA; /* tokenColors: entity.name.function */
+  --tag: #569cd6; /* tokenColors: entity.name.tag */
+  --attr: #9cdcfe; /* tokenColors: entity.other.attribute-name */
+  --val: #ce9178; /* tokenColors: string */
+  --punc: #CCCCCC; /* editor.foreground */
+  --radius-panel: 0px; /* derived: VS Code geometry */
+  --gap-panel: 0px; /* derived: VS Code geometry */
+  --radius-control: 2px; /* derived: VS Code geometry */
+  --row-h: 22px; /* derived: VS Code geometry */
+  --activitybar-w: 48px; /* derived: VS Code geometry */
+  --statusbar-h: 22px; /* derived: VS Code geometry */
+  --titlebar-h: 35px; /* derived: VS Code geometry */
+  --font-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif; /* derived: PLAN §2 */
+  --font-code: "D2Coding", Consolas, monospace; /* derived: bundled D2Coding */
+  --ui-size: 13px; /* derived: PLAN §2 */
+}
+:root[data-theme="jb-islands-dark"] {
+  --workbench-bg: #26282C; /* MainWindow.background */
+  --titlebar-bg: #26282C; /* MainWindow.background */
+  --titlebar-fg: #BCBEC4; /* IslandSchemeDark.xml: TEXT.FOREGROUND */
+  --activitybar-bg: #26282C; /* ToolWindow.Stripe.background */
+  --activitybar-fg: #D1D3D9; /* ToolWindow.Button.foreground */
+  --activitybar-inactive-fg: #9FA2A8; /* StatusBar.Widget.foreground */
+  --activitybar-active-border: #3871E1; /* control-brand-border */
+  --sidebar-bg: #191A1C; /* ToolWindow.background */
+  --sidebar-fg: #D1D3D9; /* text-default */
+  --sidebar-title-fg: #9FA2A8; /* text-muted */
+  --list-hover-bg: #FFFFFF17; /* toolbar-bg-hovered */
+  --list-active-bg: #3871E1; /* ToolWindow.Button.selectedBackground */
+  --list-active-fg: #FFFFFF; /* text-over-accent */
+  --editor-bg: #191A1C; /* IslandSchemeDark.xml: TEXT.BACKGROUND */
+  --editor-fg: #BCBEC4; /* IslandSchemeDark.xml: TEXT.FOREGROUND */
+  --gutter-fg: #4B5059; /* IslandSchemeDark.xml: LINE_NUMBERS_COLOR */
+  --tabs-bg: #191A1C; /* EditorTabs.background */
+  --tab-active-bg: #233558; /* EditorTabs.underlinedTabBackground */
+  --tab-active-fg: #D1D3D9; /* text-default */
+  --tab-inactive-bg: #191A1C; /* EditorTabs.background */
+  --tab-inactive-fg: #9FA2A8; /* text-muted */
+  --tab-active-border: #2E4D89; /* EditorTabs.underlinedBorderColor */
+  --tab-border: #26282C; /* EditorTabs.underTabsBorderColor */
+  --panel-bg: #191A1C; /* ToolWindow.background */
+  --panel-border: #26282C; /* ToolWindow.borderColor */
+  --panel-tab-active-fg: #D1D3D9; /* text-default */
+  --panel-tab-fg: #9FA2A8; /* text-muted */
+  --panel-tab-active-border: #2E4D89; /* EditorTabs.underlinedBorderColor */
+  --statusbar-bg: #26282C; /* StatusBar.background */
+  --statusbar-fg: #9FA2A8; /* StatusBar.Widget.foreground */
+  --statusbar-border: #00000000; /* StatusBar.borderColor */
+  --border: #26282C; /* editor-border */
+  --focus-border: #3871E1; /* control-brand-border */
+  --accent: #3871E1; /* control-brand-bg */
+  --fg: #BCBEC4; /* IslandSchemeDark.xml: TEXT.FOREGROUND */
+  --fg-dim: #9FA2A8; /* text-muted */
+  --link: #56A8F5; /* IslandSchemeDark.xml: DEFAULT_FUNCTION_DECLARATION */
+  --input-bg: #191A1C; /* TextField.background */
+  --input-fg: #BCBEC4; /* IslandSchemeDark.xml: TEXT.FOREGROUND */
+  --input-border: #40434A; /* control-border */
+  --input-placeholder: #9FA2A8; /* text-muted */
+  --button-bg: #3871E1; /* Button.default.startBackground */
+  --button-fg: #FFFFFF; /* Button.default.foreground */
+  --button-hover-bg: #3871E1; /* derived: no hover key */
+  --button2-bg: #40434A; /* control-bg-small */
+  --button2-fg: #D1D3D9; /* text-default */
+  --button2-hover-bg: #4B4E55; /* derived: one step lighter than control-bg-small */
+  --check-bg: #191A1C; /* TextField.background */
+  --check-border: #40434A; /* control-border */
+  --dialog-bg: #26282C; /* popup-bg */
+  --dialog-border: #26282C; /* dialog-border */
+  --shadow: rgba(0, 0, 0, 0.36); /* derived: Islands has no widget shadow color */
+  --badge-bg: #73767C; /* accent-neutral-bg */
+  --badge-fg: #FFFFFF; /* text-over-accent */
+  --settings-header-fg: #D1D3D9; /* text-default */
+  --scrollbar-thumb: rgba(159, 162, 168, 0.4); /* derived: text-muted at 40% opacity */
+  --scrollbar-thumb-hover: rgba(159, 162, 168, 0.7); /* derived: text-muted at 70% opacity */
+  --error: #FA6675; /* IslandSchemeDark.xml: ERRORS_ATTRIBUTES.EFFECT_COLOR */
+  --warning: #F2C55C; /* IslandSchemeDark.xml: WARNING_ATTRIBUTES.EFFECT_COLOR */
+  --correct: #6AAB73; /* IslandSchemeDark.xml: DEFAULT_STRING */
+  --cursor: #CED0D6; /* IslandSchemeDark.xml: CARET_COLOR */
+  --wrong: #FA6675; /* derived: --error value */
+  --pending: #5F6269; /* derived: text-disabled contrast 2.12:1 < 3.0, use gray-70 (#5F6269) contrast 2.85:1 */
+  --auto-bg: #43454A; /* IslandSchemeDark.xml: MATCHED_BRACE_ATTRIBUTES.BACKGROUND */
+  --auto-border: #4B5059; /* derived: parent scheme gutter color */
+  --kw: #CF8E6D; /* IslandSchemeDark.xml: DEFAULT_KEYWORD */
+  --str: #6AAB73; /* IslandSchemeDark.xml: DEFAULT_STRING */
+  --num: #2AACB8; /* IslandSchemeDark.xml: DEFAULT_NUMBER */
+  --cmt: #7A7E85; /* IslandSchemeDark.xml: DEFAULT_LINE_COMMENT */
+  --fn: #56A8F5; /* IslandSchemeDark.xml: DEFAULT_FUNCTION_DECLARATION */
+  --tag: #D5B778; /* IslandSchemeDark.xml: HTML_TAG_NAME */
+  --attr: #BCBEC4; /* IslandSchemeDark.xml: DEFAULT_TAG (HTML_ATTRIBUTE_NAME absent) */
+  --val: #6AAB73; /* IslandSchemeDark.xml: DEFAULT_STRING */
+  --punc: #BCBEC4; /* IslandSchemeDark.xml: TEXT.FOREGROUND */
+  --radius-panel: 10px; /* derived: theme has no window arc for panels */
+  --gap-panel: 6px; /* ContentTitle.gap */
+  --radius-control: 8px; /* Button.arc */
+  --row-h: 26px; /* derived: PLAN §2 Islands geometry */
+  --activitybar-w: 40px; /* derived: PLAN §2 Islands geometry */
+  --statusbar-h: 26px; /* derived: PLAN §2 Islands geometry */
+  --titlebar-h: 40px; /* derived: PLAN §2 Islands geometry */
+  --font-ui: Inter, "Noto Sans KR", -apple-system, sans-serif; /* derived: PLAN §2 */
+  --font-code: "D2Coding", Consolas, monospace; /* derived: bundled D2Coding */
+  --ui-size: 13px; /* derived: PLAN §2 */
+}
+:root[data-theme="vscode-light"] {
+  --workbench-bg: #F8F8F8; /* sideBar.background */
+  --titlebar-bg: #F8F8F8; /* titleBar.activeBackground */
+  --titlebar-fg: #1E1E1E; /* titleBar.activeForeground */
+  --activitybar-bg: #F8F8F8; /* activityBar.background */
+  --activitybar-fg: #1F1F1F; /* activityBar.foreground */
+  --activitybar-inactive-fg: #616161; /* activityBar.inactiveForeground */
+  --activitybar-active-border: #005FB8; /* activityBar.activeBorder */
+  --sidebar-bg: #F8F8F8; /* sideBar.background */
+  --sidebar-fg: #3B3B3B; /* sideBar.foreground */
+  --sidebar-title-fg: #3B3B3B; /* sideBarTitle.foreground */
+  --list-hover-bg: #F0F0F0; /* default: registerColor('list.hoverBackground') */
+  --list-active-bg: #0060C0; /* default: registerColor('list.activeSelectionBackground') */
+  --list-active-fg: #FFFFFF; /* default: registerColor('list.activeSelectionForeground') */
+  --editor-bg: #FFFFFF; /* editor.background */
+  --editor-fg: #3B3B3B; /* editor.foreground */
+  --gutter-fg: #6E7681; /* editorLineNumber.foreground */
+  --tabs-bg: #F8F8F8; /* editorGroupHeader.tabsBackground */
+  --tab-active-bg: #FFFFFF; /* tab.activeBackground */
+  --tab-active-fg: #3B3B3B; /* tab.activeForeground */
+  --tab-inactive-bg: #F8F8F8; /* tab.inactiveBackground */
+  --tab-inactive-fg: #616161; /* tab.inactiveForeground */
+  --tab-active-border: #005FB8; /* tab.activeBorderTop */
+  --tab-border: #E5E5E5; /* tab.border */
+  --panel-bg: #F8F8F8; /* panel.background */
+  --panel-border: #E5E5E5; /* panel.border */
+  --panel-tab-active-fg: #3B3B3B; /* panelTitle.activeForeground */
+  --panel-tab-fg: #3B3B3B; /* panelTitle.inactiveForeground */
+  --panel-tab-active-border: #005FB8; /* panelTitle.activeBorder */
+  --statusbar-bg: #F8F8F8; /* statusBar.background */
+  --statusbar-fg: #3B3B3B; /* statusBar.foreground */
+  --statusbar-border: #E5E5E5; /* statusBar.border */
+  --border: #E5E5E5; /* editorGroup.border */
+  --focus-border: #005FB8; /* focusBorder */
+  --accent: #005FB8; /* button.background */
+  --fg: #3B3B3B; /* foreground */
+  --fg-dim: #3B3B3B; /* descriptionForeground */
+  --link: #005FB8; /* textLink.foreground */
+  --input-bg: #FFFFFF; /* input.background */
+  --input-fg: #3B3B3B; /* input.foreground */
+  --input-border: #CECECE; /* input.border */
+  --input-placeholder: #767676; /* input.placeholderForeground */
+  --button-bg: #005FB8; /* button.background */
+  --button-fg: #FFFFFF; /* button.foreground */
+  --button-hover-bg: #0258A8; /* button.hoverBackground */
+  --button2-bg: #E5E5E5; /* button.secondaryBackground */
+  --button2-fg: #3B3B3B; /* button.secondaryForeground */
+  --button2-hover-bg: #CCCCCC; /* button.secondaryHoverBackground */
+  --check-bg: #F8F8F8; /* checkbox.background */
+  --check-border: #CECECE; /* checkbox.border */
+  --dialog-bg: #F8F8F8; /* editorWidget.background */
+  --dialog-border: #E5E5E5; /* widget.border */
+  --shadow: rgba(0, 0, 0, 0.16); /* default: registerColor('widget.shadow') */
+  --badge-bg: #CCCCCC; /* badge.background */
+  --badge-fg: #3B3B3B; /* badge.foreground */
+  --settings-header-fg: #1F1F1F; /* settings.headerForeground */
+  --scrollbar-thumb: rgba(100, 100, 100, 0.4); /* default: registerColor('scrollbarSlider.background') */
+  --scrollbar-thumb-hover: rgba(100, 100, 100, 0.7); /* default: registerColor('scrollbarSlider.hoverBackground') */
+  --error: #E51400; /* default: registerColor('editorError.foreground') */
+  --warning: #BF8803; /* default: registerColor('editorWarning.foreground') */
+  --correct: #73c991; /* default: registerColor('testing.iconPassed') */
+  --cursor: #000000; /* default: registerColor('editorCursor.foreground') */
+  --wrong: #E51400; /* derived: --error value */
+  --pending: #6E7681; /* derived: editorLineNumber.foreground contrast 4.59:1 ≥ 3.0 */
+  --auto-bg: #0064001a; /* default: registerColor('editorBracketMatch.background') */
+  --auto-border: #B9B9B9; /* default: registerColor('editorBracketMatch.border') */
+  --kw: #0000ff; /* tokenColors: keyword */
+  --str: #a31515; /* tokenColors: string */
+  --num: #098658; /* tokenColors: constant.numeric */
+  --cmt: #008000; /* tokenColors: comment */
+  --fn: #795E26; /* tokenColors: entity.name.function */
+  --tag: #800000; /* tokenColors: entity.name.tag */
+  --attr: #e50000; /* tokenColors: entity.other.attribute-name */
+  --val: #a31515; /* tokenColors: string */
+  --punc: #3B3B3B; /* editor.foreground */
+  --radius-panel: 0px; /* derived: VS Code geometry */
+  --gap-panel: 0px; /* derived: VS Code geometry */
+  --radius-control: 2px; /* derived: VS Code geometry */
+  --row-h: 22px; /* derived: VS Code geometry */
+  --activitybar-w: 48px; /* derived: VS Code geometry */
+  --statusbar-h: 22px; /* derived: VS Code geometry */
+  --titlebar-h: 35px; /* derived: VS Code geometry */
+  --font-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif; /* derived: PLAN §2 */
+  --font-code: "D2Coding", Consolas, monospace; /* derived: bundled D2Coding */
+  --ui-size: 13px; /* derived: PLAN §2 */
+}

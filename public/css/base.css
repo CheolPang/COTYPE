@@ -1,0 +1,160 @@
+@font-face {
+  font-family: "D2Coding";
+  src: url("../fonts/D2Coding.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font: var(--ui-size)/1.4 var(--font-ui);
+  color: var(--fg);
+  background: var(--workbench-bg);
+  scrollbar-color: var(--scrollbar-thumb) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.icon {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  background-color: currentColor;
+  mask: var(--icon) center / contain no-repeat;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  flex-shrink: 0;
+}
+
+.i-files { --icon: url("../icons/files.svg"); }
+.i-settings-gear { --icon: url("../icons/settings-gear.svg"); }
+.i-info { --icon: url("../icons/info.svg"); }
+.i-question { --icon: url("../icons/question.svg"); }
+.i-trophy { --icon: url("../icons/trophy.svg"); }
+.i-close { --icon: url("../icons/close.svg"); }
+.i-chevron-right { --icon: url("../icons/chevron-right.svg"); }
+.i-folder { --icon: url("../icons/folder.svg"); }
+.i-folder-opened { --icon: url("../icons/folder-opened.svg"); }
+.i-file { --icon: url("../icons/file.svg"); }
+.i-new-file { --icon: url("../icons/new-file.svg"); }
+.i-trash { --icon: url("../icons/trash.svg"); }
+.i-refresh { --icon: url("../icons/refresh.svg"); }
+.i-open-preview { --icon: url("../icons/open-preview.svg"); }
+.i-git-branch { --icon: url("../icons/git-branch.svg"); }
+.i-warning { --icon: url("../icons/warning.svg"); }
+.i-smiley { --icon: url("../icons/smiley.svg"); }
+.i-layout { --icon: url("../icons/layout.svg"); }
+.i-record-keys { --icon: url("../icons/record-keys.svg"); }
+.i-symbol-keyword { --icon: url("../icons/symbol-keyword.svg"); }
+.i-graph { --icon: url("../icons/graph.svg"); }
+.i-whole-word { --icon: url("../icons/whole-word.svg"); }
+.i-file-code { --icon: url("../icons/file-code.svg"); }
+.i-lightbulb { --icon: url("../icons/lightbulb.svg"); }
+.i-lock { --icon: url("../icons/lock.svg"); }
+.i-graph-line { --icon: url("../icons/graph-line.svg"); }
+.i-rocket { --icon: url("../icons/rocket.svg"); }
+.i-symbol-event { --icon: url("../icons/symbol-event.svg"); }
+.i-triangle-up { --icon: url("../icons/triangle-up.svg"); }
+.i-circle-large { --icon: url("../icons/circle-large.svg"); }
+
+.icon.inline {
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-control);
+  color: var(--button-fg);
+  background: var(--button-bg);
+  font: inherit;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--button-hover-bg);
+}
+
+.btn.secondary {
+  border-color: var(--border);
+  color: var(--button2-fg);
+  background: var(--button2-bg);
+}
+
+.btn.secondary:hover {
+  background: var(--button2-hover-bg);
+}
+
+.input {
+  min-width: 0;
+  padding: 6px 8px;
+  border: 1px solid var(--input-border);
+  border-radius: var(--radius-control);
+  color: var(--input-fg);
+  background: var(--input-bg);
+  font: inherit;
+}
+
+.input::placeholder {
+  color: var(--input-placeholder);
+}
+
+.input:focus {
+  outline: 2px solid var(--focus-border);
+  outline-offset: 1px;
+}
+
+input[type="checkbox"].check {
+  width: 16px;
+  height: 16px;
+  border: 1px solid var(--check-border);
+  accent-color: var(--accent);
+  background-color: var(--check-bg);
+}
+
+.kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.6em;
+  padding: 1px 5px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+  font: 0.9em var(--font-code);
+  line-height: 1.4;
+}
