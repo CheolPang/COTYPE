@@ -89,12 +89,19 @@ npm run dev        # 개발모드 (nodemon)
 | 키 | 동작 |
 |----|------|
 | Tab | 들여쓰기 (다음 공백 개수만큼 삽입) |
-| Ctrl+R | 재시작 |
-| Ctrl+N | 다음 스니펫 |
+| Tab | 괄호 빠져나가기 (설정에서 켠 경우) |
+| Alt+R | 재시작 |
+| Alt+N | 다음 스니펫 |
 | Esc | 리셋 |
 | Backspace | 한 글자 수정 |
 
 ---
+
+## 화면과 설정
+
+세 가지 테마(VS Code Dark/Light Modern, JetBrains Islands Dark)와 D2Coding 글꼴을 지원합니다.
+괄호·따옴표 자동 닫기, Tab 괄호 빠져나가기, Enter 자동 들여쓰기를 설정할 수 있습니다.
+자동 입력 문자는 진행률에만 반영되고 WPM·정확도에는 포함되지 않습니다.
 
 ## 디렉토리 구조
 
@@ -107,7 +114,17 @@ COTYPE-main/
 │   ├── database.js    # SQLite 헬퍼
 │   └── rankings.db    # DB 파일 (자동 생성)
 ├── public/
-│   └── index.html     # 앱 메인 페이지
+│   ├── index.html     # 앱 메인 페이지
+│   ├── css/           # 테마, 공통, 워크벤치, 뷰 스타일
+│   ├── js/            # 에디터 엔진과 화면 모듈
+│   ├── fonts/         # D2Coding 글꼴
+│   └── icons/         # Codicons 아이콘
 ├── certs/             # 인증서 파일 위치
 └── README.md
 ```
+
+## 크레딧
+
+- D2Coding — NAVER, SIL Open Font License 1.1
+- Codicons — Microsoft, CC BY 4.0
+- 테마 색상값 — VS Code 기본 테마(MIT), IntelliJ Islands 테마(Apache-2.0)
